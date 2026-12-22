@@ -195,13 +195,13 @@ a.contact-info-value:hover{color:var(--blue)}
 .qr-card{width:min(100%,264px);margin:0 auto;padding:22px}
 .qr-card img{width:220px;max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;image-rendering:auto}
 
-/* QR code: 200px display size */
-.qr-inner{grid-template-columns:minmax(0,1fr) 280px;gap:48px}
+/* QR code: 150px display size */
+.qr-inner{grid-template-columns:minmax(0,1fr) 230px;gap:48px}
 .qr-options{display:block;width:100%}
-.qr-card{width:min(100%,240px);margin:0 auto;padding:16px}
-.qr-card img{display:block;width:200px;max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;image-rendering:auto}
+.qr-card{width:min(100%,190px);margin:0 auto;padding:12px}
+.qr-card img{display:block;width:150px;max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;image-rendering:auto}
 @media(max-width:680px){
   .qr-inner{grid-template-columns:1fr;gap:24px}
-  .qr-card{width:min(100%,232px);padding:16px}
-  .qr-card img{width:200px;max-width:100%}
+  .qr-card{width:min(100%,182px);padding:12px}
+  .qr-card img{width:150px;max-width:100%}
 }
