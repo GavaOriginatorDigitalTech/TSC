@@ -48,3 +48,13 @@
 .gallery-category .photo-card{border-radius:10px}
 .gallery-category .photo-card img{object-fit:cover}
 @media(max-width:680px){.gallery-category-heading{grid-template-columns:1fr;gap:7px}.gallery-category-heading>span{grid-column:auto}.gallery-category .photo-grid{grid-template-columns:1fr;grid-auto-rows:250px}.gallery-category{padding-top:26px;margin-top:26px}}
+
+
+/* Booking page: make price and timing expectations clear before customers submit */
+.booking-info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.booking-info>div{display:flex;flex-direction:column;gap:6px;min-height:124px;padding:18px;background:#edf4fd;border:1px solid #dce8f6;border-radius:11px}
+.booking-info>div>span{color:var(--blue);font-size:9px;font-weight:800;letter-spacing:1.2px}
+.booking-info strong{color:var(--navy);font:800 16px/1.25 Manrope,sans-serif}
+.booking-info strong small{font:600 10px "DM Sans",sans-serif;color:var(--muted)}
+.booking-info>div>small{color:var(--muted);font-size:10px;line-height:1.5}
+@media(max-width:680px){.booking-info{grid-template-columns:1fr}.booking-info>div{min-height:0;padding:15px}.booking-info strong{font-size:15px}}
