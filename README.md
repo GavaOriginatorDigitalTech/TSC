@@ -4,7 +4,7 @@ Teboho Sneaker Cleaning (TSC) provides affordable sneaker cleaning services in M
 
 ## Website
 
-The website includes:
+The website uses a responsive, task-led layout with clear navigation, service information, transparent starting pricing, a photo gallery and a WhatsApp booking request flow.\n\nThe website includes:
 - Business information and contact details
 - Sneaker cleaning services and starting prices
 - A booking request form that prepares a message for WhatsApp
