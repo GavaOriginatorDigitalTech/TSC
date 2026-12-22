@@ -194,3 +194,14 @@ a.contact-info-value:hover{color:var(--blue)}
 /* Keep the single contact QR code crisp and at the original compact size. */
 .qr-card{width:min(100%,264px);margin:0 auto;padding:22px}
 .qr-card img{width:220px;max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;image-rendering:auto}
+
+/* QR code: larger single-code presentation */
+.qr-inner{grid-template-columns:minmax(0,1fr) 440px;gap:56px}
+.qr-options{display:block;width:100%}
+.qr-card{width:min(100%,420px);margin:0 auto;padding:24px}
+.qr-card img{display:block;width:360px;max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;image-rendering:auto}
+@media(max-width:680px){
+  .qr-inner{grid-template-columns:1fr;gap:24px}
+  .qr-card{width:min(100%,390px);padding:18px}
+  .qr-card img{width:100%;max-width:360px}
+}
