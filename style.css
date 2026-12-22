@@ -64,3 +64,10 @@ h1,h2,.section-heading h2,.pricing-layout h2,.booking-banner h2{font-family:"Bar
 /* Website QR code section */
 .qr-section{padding:64px 0;background:#eaf1f5;border-top:1px solid var(--line)}.qr-inner{display:grid;grid-template-columns:1fr 250px;align-items:center;gap:50px}.qr-inner h2{margin:0;font:700 clamp(38px,5vw,54px)/.98 "Barlow Condensed",Impact,sans-serif;letter-spacing:-1px;text-transform:uppercase}.qr-inner>div>p:not(.eyebrow){max-width:490px;margin:17px 0;color:var(--muted);font-size:14px}.qr-card{margin:0;padding:18px;background:#fff;text-align:center;border:1px solid var(--line);box-shadow:8px 8px 0 var(--gold)}.qr-card img{display:block;width:100%;height:auto;max-width:220px;margin:auto}.qr-card figcaption{padding-top:12px;font-size:11px;font-weight:800;letter-spacing:1px;color:var(--navy)}.qr-card figcaption span{font-size:9px;color:var(--blue)}
 @media(max-width:680px){.qr-section{padding:52px 0}.qr-inner{grid-template-columns:1fr;gap:25px}.qr-card{width:min(100%,250px);margin:auto}}
+
+
+/* Landing hero: text-led layout after removing the hero photograph */
+.hero{background:var(--paper)}
+.hero-layout{grid-template-columns:minmax(0,1fr);min-height:540px}
+.hero-copy{max-width:780px}
+@media(max-width:680px){.hero-layout{min-height:0}}
