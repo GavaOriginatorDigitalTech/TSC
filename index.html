@@ -507,31 +507,35 @@
 
 
     <script>
+        // The homepage links to the standalone request page; only bind a handler
+        // when a booking form is actually present on the current page.
         const bookingForm = document.getElementById("booking-form");
 
-        bookingForm.addEventListener("submit", function (event) {
-            event.preventDefault();
+        if (bookingForm) {
+            bookingForm.addEventListener("submit", function (event) {
+                event.preventDefault();
 
-            if (!bookingForm.reportValidity()) return;
+                if (!bookingForm.reportValidity()) return;
 
-            const formData = new FormData(bookingForm);
-            const details = [
-                "Hi Teboho Sneaker Cleaning (TSC), I would like to request a sneaker cleaning.",
-                "",
-                "Name: " + formData.get("name"),
-                "Phone: " + formData.get("phone"),
-                "Service: " + formData.get("service"),
-                "Number of pairs: " + formData.get("pairs"),
-                "Preferred date: " + (formData.get("date") || "Flexible"),
-                "Handover: " + formData.get("handover"),
-                "Additional details: " + (formData.get("notes") || "None"),
-                "",
-                "Please confirm the price and availability. Thank you."
-            ];
+                const formData = new FormData(bookingForm);
+                const details = [
+                    "Hi Teboho Sneaker Cleaning (TSC), I would like to request a sneaker cleaning.",
+                    "",
+                    "Name: " + formData.get("name"),
+                    "Phone: " + formData.get("phone"),
+                    "Service: " + formData.get("service"),
+                    "Number of pairs: " + formData.get("pairs"),
+                    "Preferred date: " + (formData.get("date") || "Flexible"),
+                    "Handover: " + formData.get("handover"),
+                    "Additional details: " + (formData.get("notes") || "None"),
+                    "",
+                    "Please confirm the price and availability. Thank you."
+                ];
 
-            const whatsappUrl = "https://wa.me/27797480666?text=" + encodeURIComponent(details.join(String.fromCharCode(10)));
-            window.location.href = whatsappUrl;
-        });
+                const whatsappUrl = "https://wa.me/27797480666?text=" + encodeURIComponent(details.join(String.fromCharCode(10)));
+                window.location.href = whatsappUrl;
+            });
+        }
     </script>
 </body>
 </html>
