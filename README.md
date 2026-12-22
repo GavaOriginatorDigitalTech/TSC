@@ -17,7 +17,7 @@ The website includes:
 - **Phone / WhatsApp:** 079 748 0666
 - **Email:** tebohosneakercleaning@gmail.com
 - **Business hours:** 08:00–22:00, Monday–Sunday
-- **Starting price:** R40 per pair
+- **Starting price:** R50 per pair
 - **Typical turnaround:** 2–3 working days
 
 ## Files
