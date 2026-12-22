@@ -48,3 +48,6 @@ h1,h2,.section-heading h2,.pricing-layout h2,.booking-banner h2{font-family:"Bar
 .contact-details a:hover,.text-link:hover{color:var(--blue-deep)}
 @media(max-width:680px){.hero{background:var(--paper)}.hero h1{font-size:clamp(64px,16vw,86px)}.hero-photo img{height:250px}.service-row:hover{padding-left:7px;padding-right:7px}}
 @media(prefers-reduced-motion:reduce){.hero-photo,.service-row,.photo-card img,.button{transition:none!important}}
+
+.availability-strip{padding:9px 18px;background:var(--blue);color:#fff;text-align:center;font-size:10px;font-weight:800;letter-spacing:1.5px}.availability-strip span{padding:0 10px;color:var(--gold)}
+@media(max-width:680px){.availability-strip{font-size:9px;letter-spacing:1px;padding:8px 10px}}
