@@ -190,3 +190,7 @@ a.contact-info-value:hover{color:var(--blue)}
 .qr-card figcaption{line-height:1.55}
 @media(max-width:760px){.qr-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 @media(max-width:480px){.qr-options{grid-template-columns:1fr}.qr-card{width:min(100%,300px);margin-inline:auto}}
+
+/* Keep the single contact QR code crisp and at the original compact size. */
+.qr-card{width:min(100%,264px);margin:0 auto;padding:22px}
+.qr-card img{width:220px;max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;image-rendering:auto}
