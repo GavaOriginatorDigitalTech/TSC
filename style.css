@@ -110,7 +110,7 @@ a.contact-info-value:hover{color:var(--blue)}
 .photo-card{border-radius:14px}
 .photo-card img{object-position:center}
 .booking-banner{padding:68px 0}
-.qr-inner{grid-template-columns:minmax(0,1fr) 230px;gap:70px}
+.qr-inner{grid-template-columns:minmax(0,1fr) 340px;gap:50px}
 .contact-section{padding-top:92px;padding-bottom:96px}
 .footer-main{padding-block:44px}
 @media(max-width:1000px){
@@ -168,7 +168,7 @@ a.contact-info-value:hover{color:var(--blue)}
   .booking-banner-inner{align-items:flex-start;flex-direction:column;gap:22px}
   .booking-banner h2{font-size:clamp(38px,10vw,46px)}
   .qr-inner{grid-template-columns:1fr;gap:24px}
-  .qr-card{width:min(100%,240px)}
+  .qr-card{width:min(100%,320px)}
   .contact-section{padding-top:66px;padding-bottom:70px}
   .contact-layout{grid-template-columns:1fr}
   .contact-address{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}
@@ -189,4 +189,4 @@ a.contact-info-value:hover{color:var(--blue)}
 .qr-card img{aspect-ratio:1;object-fit:contain}
 .qr-card figcaption{line-height:1.55}
 @media(max-width:760px){.qr-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
-@media(max-width:480px){.qr-options{grid-template-columns:1fr}.qr-card{width:min(100%,250px);margin-inline:auto}}
+@media(max-width:480px){.qr-options{grid-template-columns:1fr}.qr-card{width:min(100%,300px);margin-inline:auto}}
